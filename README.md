@@ -34,6 +34,9 @@ LifeTrip 把一段城市漫步画成地铁线路图。安福路、愚园路、�
 
 </details>
 
+<details>
+<summary>版本明细</summary>
+
 ## 产品资料
 
 
@@ -51,6 +54,8 @@ LifeTrip 把一段城市漫步画成地铁线路图。安福路、愚园路、�
 | MapLibre 暗色线路图 | ✅ |
 
 ---
+
+</details>
 
 ## 技术与特色
 
